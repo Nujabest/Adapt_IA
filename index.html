@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Parcelles Aisne</title>
+
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet/dist/leaflet.css"
+  />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div id="bar_recherche">
+    <input type="text" id="code_insee" placeholder="Code INSEE" />
+    <input type="text" id="com_abs" placeholder="N° Commune absorbée (optionnel)" />
+    <input type="text" id="section" placeholder="Section" />
+    <input type="text" id="numero" placeholder="Numéro" />
+    <button id="btn-recherche" type="button">Rechercher</button>
+
+    <label for="filtre_siren" class="checkbox-label">
+      <input type="checkbox" id="filtre_siren" />
+      Parcelles avec SIREN
+    </label>
+  </div>
+
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
